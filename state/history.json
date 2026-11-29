@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "copilot",
+      "title": "GitHub Copilot's Triple AI Upgrade: New Models & Agent Power!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Copilot Gets 3 New Expert Brains! Massive AI Leap!",
+        "Your Copilot Just Got 3x Smarter! Agentic Coding NOW!"
+      ],
+      "active_title": "Your Copilot Just Got 3x Smarter! Agentic Coding NOW!",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "P0zhwtlwonc",
+      "published_at": "2026-11-29T00:44:30.680601+00:00"
+    },
+    {
       "topic": "ai_news",
       "title": "560 BILLION Parameters! New Open-Source Medical AI Just Dropped!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "gl5X4s9-cso",
       "published_at": "2026-08-15T16:07:10.215137+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor AI Agents: 3X Faster Coding Power!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "Cursor's AI Agents Just Got a HUGE Speed Boost!",
-        "Triple Speed: Cursor AI Agents Unleashed!"
-      ],
-      "active_title": "Cursor's AI Agents Just Got a HUGE Speed Boost!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "iRowz8sw7WE",
-      "published_at": "2026-08-15T04:22:36.326539+00:00"
     }
   ]
 }
