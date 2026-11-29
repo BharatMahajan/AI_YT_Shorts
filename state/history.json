@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "GitHub Copilot Sees ALL! Plus Smarter Dev AI!",
+      "hook_style": "Open with a sharp question the viewer is already wondering.",
+      "title_variants": [
+        "Copilot's Vision + GPT-6.2: AI Just Got Real!",
+        "GitHub Copilot's Visual AI & Brain Upgrade!"
+      ],
+      "active_title": "GitHub Copilot's Visual AI & Brain Upgrade!",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "dubGvOm5-SY",
+      "published_at": "2026-11-29T17:48:18.290851+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "GitHub Copilot's Triple AI Upgrade: New Models & Agent Power!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "fS4LhuMuNC4",
       "published_at": "2026-08-16T04:34:31.394440+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor: 3X Faster AI Agents Amidst SpaceX's $60B Bet!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Cursor Agents Speed Up 3X! Faster AI Coding!",
-        "SpaceX Bought Cursor? AI Agents Are Still 3X Faster!"
-      ],
-      "active_title": "Cursor Agents Speed Up 3X! Faster AI Coding!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "gl5X4s9-cso",
-      "published_at": "2026-08-15T16:07:10.215137+00:00"
     }
   ]
 }
