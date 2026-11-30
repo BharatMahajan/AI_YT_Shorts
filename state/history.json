@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "Claude's Quantum Crypto Flaw & Anthropic's AI Safety Pause!",
+      "hook_style": "Open with 'Here's what just changed and why it matters'.",
+      "title_variants": [
+        "Anthropic Shakes Up AI: Quantum Crypto & Safety First!",
+        "Claude's Encryption Breakthrough & Anthropic's Model Delay!"
+      ],
+      "active_title": "Claude's Quantum Crypto Flaw & Anthropic's AI Safety Pause!",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "rmC3ZJ__bfc",
+      "published_at": "2026-11-30T21:29:30.758696+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "GitHub Copilot: Smarter AI Brain, Agentic Azure DevOps!",
       "hook_style": "Open with 'Here's what just changed and why it matters'.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "IDttJ3b9yyA",
       "published_at": "2026-08-17T04:28:41.609620+00:00"
-    },
-    {
-      "topic": "ai_news",
-      "title": "OpenAI's AI Safety Team: DISSOLVED! Catastrophic Risks!?",
-      "hook_style": "Open with a surprising one-line stat or claim.",
-      "title_variants": [
-        "OpenAI Scraps Catastrophic AI Risk Team!",
-        "OpenAI Dissolves Key AI Safety Division!"
-      ],
-      "active_title": "OpenAI Dissolves Key AI Safety Division!",
-      "title_variant": 2,
-      "thumb_variant": 0,
-      "video_id": "_kfjIyqX44s",
-      "published_at": "2026-08-16T16:04:08.731083+00:00"
     }
   ]
 }
