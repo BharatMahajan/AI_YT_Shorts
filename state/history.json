@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Amazon's Massive New AI Model Just Landed!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "Amazon Drops Ergo: Massive Open-Weight AI!",
+        "Meet Ergo: Amazon's 1.1 Trillion Parameter AI!"
+      ],
+      "active_title": "Meet Ergo: Amazon's 1.1 Trillion Parameter AI!",
+      "title_variant": 2,
+      "thumb_variant": 0,
+      "video_id": "17462qWRaf4",
+      "published_at": "2026-12-02T09:03:01.127850+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor becomes Grok Build: New AI Features Unlocked!",
       "hook_style": "Open mid-action, like you're continuing an exciting thought.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "6iUyD_aYl7U",
       "published_at": "2026-08-18T04:31:15.867344+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot's NEW AI Choice & Grok 4.6! 🚀",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "GitHub Copilot: Pick YOUR AI Brain!",
-        "Copilot's NEW Model Choice & Power Boost!"
-      ],
-      "active_title": "GitHub Copilot's NEW AI Choice & Grok 4.6! 🚀",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "hzIipYbJMHg",
-      "published_at": "2026-08-17T16:12:56.847369+00:00"
     }
   ]
 }
