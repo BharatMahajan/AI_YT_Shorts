@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "AI Just Found Flaws in Internet Security!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "OpenAI and Anthropic Expose Internet Crypto Flaws!",
+        "Massive AI Discovery Threatens Internet Security!"
+      ],
+      "active_title": "AI Just Found Flaws in Internet Security!",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "mqLXEsUTR4Y",
+      "published_at": "2026-12-06T13:24:43.655752+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor AI Rebranded to Grok Build: What's New?",
       "hook_style": "Open with 'Here's what just changed and why it matters'.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "DgvzU1Zwoi4",
       "published_at": "2026-08-22T04:30:54.843667+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot Gets SMARTER! ✨ Your AI Copilot Just Leveled Up!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "GitHub Copilot's Latest Upgrade Revealed!",
-        "NEW GitHub Copilot Features You NEED to See!"
-      ],
-      "active_title": "GitHub Copilot's Latest Upgrade Revealed!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "37keR-yW25g",
-      "published_at": "2026-08-21T16:13:34.005015+00:00"
     }
   ]
 }
