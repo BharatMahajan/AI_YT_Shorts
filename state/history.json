@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "copilot",
+      "title": "GitHub Copilot Fusion Cuts Coding Agent Costs Up To 67 Percent!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Satya Nadella Reveals Massive GitHub Copilot Cost Drop!",
+        "GitHub Copilot Fusion Leads The Coding Agent Race!"
+      ],
+      "active_title": "Satya Nadella Reveals Massive GitHub Copilot Cost Drop!",
+      "title_variant": 1,
+      "thumb_variant": 1,
+      "video_id": "-DY6g-utOpY",
+      "published_at": "2026-12-07T15:07:47.404261+00:00"
+    },
+    {
       "topic": "ai_news",
       "title": "YouTube Demonetizes AI Music!",
       "hook_style": "Open with 'Here's what just changed and why it matters'.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "sDcz62c-368",
       "published_at": "2026-08-23T04:26:08.544118+00:00"
-    },
-    {
-      "topic": "claude",
-      "title": "Claude's Wild Ride: Watermark Bypasses & Opus 4.6 Flaws!",
-      "hook_style": "Open with a surprising one-line stat or claim.",
-      "title_variants": [
-        "Claude's Double Whammy: Watermarks Hacked, Opus 4.6 Leaks!",
-        "Invisible Watermarks & Smut-Machine: Claude's Latest Saga!"
-      ],
-      "active_title": "Invisible Watermarks & Smut-Machine: Claude's Latest Saga!",
-      "title_variant": 2,
-      "thumb_variant": 0,
-      "video_id": "NUR11e7ixJQ",
-      "published_at": "2026-08-22T16:02:56.708463+00:00"
     }
   ]
 }
