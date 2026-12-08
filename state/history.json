@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "AWS Just Brought Claude On-Premises!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "AWS Brings Claude On-Premises Now!",
+        "Claude Is Finally Available On-Premises!"
+      ],
+      "active_title": "Claude Is Finally Available On-Premises!",
+      "title_variant": 2,
+      "thumb_variant": 0,
+      "video_id": "ZjKyPTsHqs8",
+      "published_at": "2026-12-08T04:23:29.786419+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "GitHub Copilot Fusion Cuts Coding Agent Costs Up To 67 Percent!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "X_7gZrjteh8",
       "published_at": "2026-08-23T15:55:39.774692+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor Reimagined: Code Hosting & Workspace Mastery!",
-      "hook_style": "Open with a bold contrarian take, then justify it.",
-      "title_variants": [
-        "Cursor's AI Evolution: Host Code & Google Power!",
-        "Cursor Destroys Old Ideas: Code Hosted, Google AI!"
-      ],
-      "active_title": "Cursor Reimagined: Code Hosting & Workspace Mastery!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "sDcz62c-368",
-      "published_at": "2026-08-23T04:26:08.544118+00:00"
     }
   ]
 }
