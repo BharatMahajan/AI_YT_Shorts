@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "claude",
+      "title": "Anthropic Says Stop Building AI Agents So Fast!",
+      "hook_style": "Open with 'Here's what just changed and why it matters'.",
+      "title_variants": [
+        "Anthropic's Surprising Advice on AI Agents!",
+        "Why Anthropic Wants You to Write Simple Code First!"
+      ],
+      "active_title": "Why Anthropic Wants You to Write Simple Code First!",
+      "title_variant": 2,
+      "thumb_variant": 0,
+      "video_id": "sb5bQRdliG8",
+      "published_at": "2026-12-08T16:41:26.190242+00:00"
+    },
+    {
+      "topic": "claude",
       "title": "AWS Just Brought Claude On-Premises!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "NpO1qtTP0Eo",
       "published_at": "2026-08-24T04:44:10.581295+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor Origin: SpaceX's $60B Bet on Dev's Future!",
-      "hook_style": "Open with a surprising one-line stat or claim.",
-      "title_variants": [
-        "SpaceX Powers Cursor: Origin Code Hosting Revealed!",
-        "Cursor's Origin: The $60B AI Code Revolution!"
-      ],
-      "active_title": "Cursor Origin: SpaceX's $60B Bet on Dev's Future!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "X_7gZrjteh8",
-      "published_at": "2026-08-23T15:55:39.774692+00:00"
     }
   ]
 }
