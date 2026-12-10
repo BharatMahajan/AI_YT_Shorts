@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Google Brings OpenAI and Anthropic Models to Gemini Agent!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "Google Just Integrated OpenAI & Anthropic Into Gemini!",
+        "The Ultimate AI Mashup Is Here With Gemini Agent!"
+      ],
+      "active_title": "Google Just Integrated OpenAI & Anthropic Into Gemini!",
+      "title_variant": 1,
+      "thumb_variant": 0,
+      "video_id": "MSwbr5oVfdk",
+      "published_at": "2026-12-10T06:56:18.741008+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor Becomes Grok Build: Huge AI Coding Update!",
       "hook_style": "Open mid-action, like you're continuing an exciting thought.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "YHJ-z-JOdlc",
       "published_at": "2026-08-25T16:25:34.885999+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot Joins Your Team Chat & Upgrades Old Code!",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "Copilot's NEW Team AI & .NET Upgrades!",
-        "AI Code Modernization & Chat Integration for Copilot!"
-      ],
-      "active_title": "AI Code Modernization & Chat Integration for Copilot!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "kolX_lzhHmE",
-      "published_at": "2026-08-25T04:24:44.113744+00:00"
     }
   ]
 }
