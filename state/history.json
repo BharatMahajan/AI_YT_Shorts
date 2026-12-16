@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "Anthropic’s New Auto Router Makes Claude Smarter Than Ever!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Claude's New Auto Router Changes Everything!",
+        "Anthropic's Auto Router Picks The Best Claude Model!"
+      ],
+      "active_title": "Claude's New Auto Router Changes Everything!",
+      "title_variant": 1,
+      "thumb_variant": 0,
+      "video_id": "TuEvbPrRigM",
+      "published_at": "2026-12-16T08:04:09.493714+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "GitHub Copilot Fusion Uses 41% Less Energy!",
       "hook_style": "Open by busting a common misconception.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "UoYAD3azYkM",
       "published_at": "2026-09-04T22:35:38.731650+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor's NEW Self-Hosted AI! Secure Your Code!",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "Cursor's AI Goes On-Prem: Total Code Security!",
-        "Cursor's Game-Changer: Private AI Agents for Devs!"
-      ],
-      "active_title": "Cursor's NEW Self-Hosted AI! Secure Your Code!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "G1KjslV33GY",
-      "published_at": "2026-09-04T11:26:44.848260+00:00"
     }
   ]
 }
