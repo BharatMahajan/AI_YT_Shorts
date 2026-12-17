@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "cursor",
+      "title": "Cursor Cloud Agents Just Dropped! Massive AI Coding Upgrade",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Cursor Cloud Agents Are Here! See What Changed",
+        "How Cursor Cloud Agents Just Changed AI Coding"
+      ],
+      "active_title": "How Cursor Cloud Agents Just Changed AI Coding",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "vNxiryfgu5c",
+      "published_at": "2026-12-17T23:36:09.508179+00:00"
+    },
+    {
+      "topic": "cursor",
       "title": "Cursor Git Safe Commits: Game Changer for AI Coding!",
       "hook_style": "Open with a bold contrarian take, then justify it.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "dfpNkKZ7HB8",
       "published_at": "2026-09-07T00:00:44.661370+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot Just Got MULTIPLE Brains!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Copilot's Dual AI Power Up!",
-        "GitHub Copilot: Pick Your AI Brain!"
-      ],
-      "active_title": "GitHub Copilot: Pick Your AI Brain!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "94IVsRGBqnA",
-      "published_at": "2026-09-06T13:46:18.232179+00:00"
     }
   ]
 }
