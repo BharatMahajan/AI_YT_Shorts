@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Mistral AI Just Dropped Mistral 5 Flash and Nano Models!",
+      "hook_style": "Open with 'Here's what just changed and why it matters'.",
+      "title_variants": [
+        "Mistral AI's New Open-Weight Models Are Here!",
+        "Massive Open-Weight AI Drop From Mistral!"
+      ],
+      "active_title": "Mistral AI Just Dropped Mistral 5 Flash and Nano Models!",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "y-S1eJSd18c",
+      "published_at": "2026-12-18T11:21:34.619543+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor Cloud Agents Just Dropped! Massive AI Coding Upgrade",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "6u6Gyk1ZAq4",
       "published_at": "2026-09-07T10:26:33.849125+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "Copilot's NEW BRAINS! Your AI Partner Just Got SMARTER!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "GitHub Copilot: Astra Unleashed & Multi-Model Power!",
-        "Massive Copilot Update: GPT-6 Astra & AI Choices!"
-      ],
-      "active_title": "Massive Copilot Update: GPT-6 Astra & AI Choices!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "dfpNkKZ7HB8",
-      "published_at": "2026-09-07T00:00:44.661370+00:00"
     }
   ]
 }
