@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "Gemini Helium Drops Into GitHub Copilot!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Google's Gemini Helium Lands in Copilot!",
+        "Massive AI Upgrade Hits GitHub Copilot Today!"
+      ],
+      "active_title": "Google's Gemini Helium Lands in Copilot!",
+      "title_variant": 1,
+      "thumb_variant": 1,
+      "video_id": "hzsj_lL9MX4",
+      "published_at": "2026-12-19T22:04:54.009522+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "Gemini Helium Lands in GitHub Copilot!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "bJSWrEVCxkQ",
       "published_at": "2026-09-08T21:59:14.388377+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor's Secret Weapon: Self-Hosted AI Agents!",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "Cursor's Latest: Keep Your AI PRIVATE!",
-        "Run Cursor AI Anywhere: New Features!"
-      ],
-      "active_title": "Cursor's Latest: Keep Your AI PRIVATE!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "cYxljJAzRmE",
-      "published_at": "2026-09-08T09:43:02.693096+00:00"
     }
   ]
 }
