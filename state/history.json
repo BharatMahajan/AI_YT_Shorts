@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "Claude Just Learned to Speak and Write Your Emails!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Claude Just Got Massive Voice and Task Updates!",
+        "Anthropic Drops New Voice and Translation Features for Claude!"
+      ],
+      "active_title": "Anthropic Drops New Voice and Translation Features for Claude!",
+      "title_variant": 2,
+      "thumb_variant": 0,
+      "video_id": "xZYh2r26avE",
+      "published_at": "2026-12-20T12:05:05.761440+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "Gemini Helium Drops Into GitHub Copilot!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "XYTrtWnhA4k",
       "published_at": "2026-09-09T09:55:42.008226+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor's AI Goes Local! Self-Hosted Agents for Total Code Control!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "Cursor AI: Secure Coding On Your Network!",
-        "Self-Hosted Cursor AI: Unprecedented Privacy!"
-      ],
-      "active_title": "Cursor AI: Secure Coding On Your Network!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "bJSWrEVCxkQ",
-      "published_at": "2026-09-08T21:59:14.388377+00:00"
     }
   ]
 }
