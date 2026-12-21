@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "cursor",
+      "title": "Cursor AI Rebrand & Huge Feature Drops!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Cursor Editor Massive Updates You Missed!",
+        "Why Cursor's Latest Release Changes Everything!"
+      ],
+      "active_title": "Cursor AI Rebrand & Huge Feature Drops!",
+      "title_variant": 0,
+      "thumb_variant": 1,
+      "video_id": "phZ39id8Jk4",
+      "published_at": "2026-12-21T17:58:23.340985+00:00"
+    },
+    {
+      "topic": "cursor",
       "title": "Cursor Debug Mode Changes Everything!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "gDxNV_9rTjs",
       "published_at": "2026-09-10T09:53:51.986227+00:00"
-    },
-    {
-      "topic": "ai_news",
-      "title": "OpenAI's Math Bomb: AI Cracks Unsolvable Equations!",
-      "hook_style": "Open with a bold contrarian take, then justify it.",
-      "title_variants": [
-        "AI Solves Centuries-Old Math Problem!",
-        "OpenAI Breaks Math Barrier: AI Changes Everything!"
-      ],
-      "active_title": "OpenAI Breaks Math Barrier: AI Changes Everything!",
-      "title_variant": 2,
-      "thumb_variant": 0,
-      "video_id": "aoVYDj2WOhA",
-      "published_at": "2026-09-09T22:02:35.918844+00:00"
     }
   ]
 }
