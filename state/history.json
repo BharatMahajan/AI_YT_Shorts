@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "ai_news",
+      "title": "Anthropic Claude Cross-Project Messaging Beta is Here!",
+      "hook_style": "Open with a sharp question the viewer is already wondering.",
+      "title_variants": [
+        "Claude Apps Just Got Cross-Project Messaging!",
+        "Anthropic's Huge New Claude Feature Explained!"
+      ],
+      "active_title": "Claude Apps Just Got Cross-Project Messaging!",
+      "title_variant": 1,
+      "thumb_variant": 0,
+      "video_id": "FgFvVdvUsmc",
+      "published_at": "2026-12-22T15:57:47.870090+00:00"
+    },
+    {
+      "topic": "ai_news",
       "title": "Anthropic Just Dropped Claude 5.6!",
       "hook_style": "Open with a bold contrarian take, then justify it.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "oSiJSq5WGdE",
       "published_at": "2026-09-11T09:55:24.936518+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot: AI Brains JUST Got a Massive Upgrade!",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "Copilot Leveled Up! GPT-6 Astra & HydraFusion",
-        "New GitHub Copilot: Smarter Than Ever!"
-      ],
-      "active_title": "GitHub Copilot: AI Brains JUST Got a Massive Upgrade!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "GN6HpIPGQbs",
-      "published_at": "2026-09-10T21:56:52.868281+00:00"
     }
   ]
 }
