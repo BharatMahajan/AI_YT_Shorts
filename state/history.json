@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Anthropic Just Dropped Claude 5.6!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "Claude 5.6 is Here!",
+        "Anthropic's Massive AI Upgrade!"
+      ],
+      "active_title": "Claude 5.6 is Here!",
+      "title_variant": 1,
+      "thumb_variant": 0,
+      "video_id": "Gp4H3fSmwGg",
+      "published_at": "2026-12-22T00:32:45.426706+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor AI Rebrand & Huge Feature Drops!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "GN6HpIPGQbs",
       "published_at": "2026-09-10T21:56:52.868281+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot's New Brains: GPT-6 Astra & HydraFusion Unleashed!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Copilot Just Got a Double AI Upgrade!",
-        "Your AI Coding Partner Just Leveled Up!"
-      ],
-      "active_title": "GitHub Copilot's New Brains: GPT-6 Astra & HydraFusion Unleashed!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "gDxNV_9rTjs",
-      "published_at": "2026-09-10T09:53:51.986227+00:00"
     }
   ]
 }
