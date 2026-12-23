@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "GitHub Copilot Fusion Slashes Coding Costs!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "GitHub Copilot Fusion Cuts Costs 58 Percent!",
+        "Massive GitHub Copilot Fusion Update Is Here!"
+      ],
+      "active_title": "Massive GitHub Copilot Fusion Update Is Here!",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "S9NXS-Hb51Y",
+      "published_at": "2026-12-23T22:00:14.978305+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "GitHub Copilot Just Got Claude 5.6!",
       "hook_style": "Open with 'Here's what just changed and why it matters'.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "oP9vaNMrICU",
       "published_at": "2026-09-12T22:32:37.686904+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor Projects: AI Finally Tackles HUGE Codebases!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Cursor's Game Changer: AI Projects with Subagents!",
-        "Massive Dev Work? Cursor Projects Got You!"
-      ],
-      "active_title": "Massive Dev Work? Cursor Projects Got You!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "xninrnP5_IQ",
-      "published_at": "2026-09-12T10:53:41.024480+00:00"
     }
   ]
 }
