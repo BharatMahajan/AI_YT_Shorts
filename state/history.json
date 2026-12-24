@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "Claude Opus 5.6 is Here! Anthropic's Massive New Models Drop",
+      "hook_style": "Open with 'Here's what just changed and why it matters'.",
+      "title_variants": [
+        "Claude Opus 5.6 Dropped! Everything You Need to Know",
+        "Anthropic Just Released Claude Opus and Sonnet 5.6!"
+      ],
+      "active_title": "Claude Opus 5.6 is Here! Anthropic's Massive New Models Drop",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "nhBB_Lhd1Tc",
+      "published_at": "2026-12-24T10:12:21.247071+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "GitHub Copilot Fusion Slashes Coding Costs!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2785,20 +2799,6 @@
       "thumb_variant": 0,
       "video_id": "5hU08FrBMEQ",
       "published_at": "2026-09-13T12:03:42.924184+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor Projects: AI Tackles Your Biggest Codebases!",
-      "hook_style": "Open with a bold contrarian take, then justify it.",
-      "title_variants": [
-        "Cursor AI: The Future of Project Management!",
-        "Code with AI: Cursor Projects Unveiled!"
-      ],
-      "active_title": "Code with AI: Cursor Projects Unveiled!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "oP9vaNMrICU",
-      "published_at": "2026-09-12T22:32:37.686904+00:00"
     }
   ]
 }
