@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "cursor",
+      "title": "Cursor CLI Git Hooks & Safe Agent Commits!",
+      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
+      "title_variants": [
+        "Cursor AI Just Dropped CLI Git Hooks!",
+        "Massive Cursor Update: Safe Agent Commits!"
+      ],
+      "active_title": "Cursor AI Just Dropped CLI Git Hooks!",
+      "title_variant": 1,
+      "thumb_variant": 1,
+      "video_id": "we8ehHSi4wM",
+      "published_at": "2026-12-25T22:48:31.473543+00:00"
+    },
+    {
+      "topic": "cursor",
       "title": "Cursor's Latest: Debugging and Deployment Made EASY!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2785,20 +2799,6 @@
       "thumb_variant": 1,
       "video_id": "3eXUtX9kzCM",
       "published_at": "2026-09-14T22:47:09.923900+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot Gets Hyper-Smart: Multi-Model AI & Auto-Review!",
-      "hook_style": "Open with a surprising one-line stat or claim.",
-      "title_variants": [
-        "Copilot's NEW BRAIN! HydraFusion & Auto-Review Unleashed!",
-        "AI Code Review Solved! Copilot's Latest Upgrades!"
-      ],
-      "active_title": "Copilot's NEW BRAIN! HydraFusion & Auto-Review Unleashed!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "GK_iGYcONk0",
-      "published_at": "2026-09-14T12:53:13.879799+00:00"
     }
   ]
 }
