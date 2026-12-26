@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Alibaba's Qwen Model Slashed by 97 Percent!",
+      "hook_style": "Open with a sharp question the viewer is already wondering.",
+      "title_variants": [
+        "Tiny AI Breakthrough: Qwen Slashed 97 Percent!"
+      ],
+      "active_title": "Alibaba's Qwen Model Slashed by 97 Percent!",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "N_Ygq4z-4Dg",
+      "published_at": "2026-12-26T09:49:13.836076+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor CLI Git Hooks & Safe Agent Commits!",
       "hook_style": "Open mid-action, like you're continuing an exciting thought.",
@@ -2785,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "yCw8cRqqm70",
       "published_at": "2026-09-15T13:49:00.901698+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot: Smarter, Faster, AND You're in Control!",
-      "hook_style": "Open with a surprising one-line stat or claim.",
-      "title_variants": [
-        "GitHub Copilot: Choose Your AI's Brain!",
-        "Copilot's NEW BRAINS: Cost-Control & HydraFusion!"
-      ],
-      "active_title": "GitHub Copilot: Choose Your AI's Brain!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "3eXUtX9kzCM",
-      "published_at": "2026-09-14T22:47:09.923900+00:00"
     }
   ]
 }
