@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "copilot",
+      "title": "JetBrains Just Got Massive GitHub Copilot Upgrades!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "GitHub Copilot for JetBrains Just Leveled Up!",
+        "Massive Copilot Update for JetBrains Users!"
+      ],
+      "active_title": "JetBrains Just Got Massive GitHub Copilot Upgrades!",
+      "title_variant": 0,
+      "thumb_variant": 1,
+      "video_id": "rQAnwnyGnVs",
+      "published_at": "2026-12-27T00:41:48.154651+00:00"
+    },
+    {
       "topic": "ai_news",
       "title": "Alibaba's Qwen Model Slashed by 97 Percent!",
       "hook_style": "Open with a sharp question the viewer is already wondering.",
@@ -2784,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "z3EfadFsp3g",
       "published_at": "2026-09-15T22:30:19.814789+00:00"
-    },
-    {
-      "topic": "claude",
-      "title": "Claude Opus 5: Fable Power, Half The Cost! Plus New AI Tool!",
-      "hook_style": "Open with 'Here's what just changed and why it matters'.",
-      "title_variants": [
-        "Claude Opus 5: Cheaper, Smarter AI Just Dropped!",
-        "Anthropic's Opus 5: Fable-Level Power For Less!"
-      ],
-      "active_title": "Anthropic's Opus 5: Fable-Level Power For Less!",
-      "title_variant": 2,
-      "thumb_variant": 0,
-      "video_id": "yCw8cRqqm70",
-      "published_at": "2026-09-15T13:49:00.901698+00:00"
     }
   ]
 }
