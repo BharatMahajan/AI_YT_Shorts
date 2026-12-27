@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "GitHub Copilot's JetBrains Upgrade is Here!",
+      "hook_style": "Open by busting a common misconception.",
+      "title_variants": [
+        "JetBrains Copilot Just Got Better!",
+        "Massive GitHub Copilot Updates for JetBrains"
+      ],
+      "active_title": "GitHub Copilot's JetBrains Upgrade is Here!",
+      "title_variant": 0,
+      "thumb_variant": 1,
+      "video_id": "yLuttXDjcWM",
+      "published_at": "2026-12-27T23:46:42.573373+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "GitHub Copilot JetBrains Update: Automations & Remote Sessions!",
       "hook_style": "Open with a bold contrarian take, then justify it.",
       "title_variants": [
@@ -2784,20 +2798,6 @@
       "thumb_variant": 1,
       "video_id": "S4VZTx0VYGc",
       "published_at": "2026-09-16T22:21:35.680889+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor's AI: Now It Learns Your WHOLE Project!",
-      "hook_style": "Open with a sharp question the viewer is already wondering.",
-      "title_variants": [
-        "Cursor's New Project Context is a Game-Changer!",
-        "Build Faster with Cursor's AI Project Awareness!"
-      ],
-      "active_title": "Cursor's AI: Now It Learns Your WHOLE Project!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "mthD0Shn_Oc",
-      "published_at": "2026-09-16T13:40:10.829955+00:00"
     }
   ]
 }
