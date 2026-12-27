@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "GitHub Copilot JetBrains Update: Automations & Remote Sessions!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "JetBrains Copilot Just Dropped Cron Triggers!",
+        "GitHub Copilot for JetBrains: Massive Upgrade!"
+      ],
+      "active_title": "GitHub Copilot JetBrains Update: Automations & Remote Sessions!",
+      "title_variant": 0,
+      "thumb_variant": 1,
+      "video_id": "kh1K4zj0hnA",
+      "published_at": "2026-12-27T14:33:04.975618+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "JetBrains Just Got Massive GitHub Copilot Upgrades!",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2784,20 +2798,6 @@
       "thumb_variant": 1,
       "video_id": "mthD0Shn_Oc",
       "published_at": "2026-09-16T13:40:10.829955+00:00"
-    },
-    {
-      "topic": "claude",
-      "title": "Claude's NEW Update: Opus 5 Saves Cash, Automates WhatsApp!",
-      "hook_style": "Open with 'Here's what just changed and why it matters'.",
-      "title_variants": [
-        "Anthropic's Claude: Opus 5 Price Drop & WhatsApp Automation!",
-        "Claude Opus 5 & Meta: AI Power-Up You Need to See!"
-      ],
-      "active_title": "Claude Opus 5 & Meta: AI Power-Up You Need to See!",
-      "title_variant": 2,
-      "thumb_variant": 0,
-      "video_id": "z3EfadFsp3g",
-      "published_at": "2026-09-15T22:30:19.814789+00:00"
     }
   ]
 }
