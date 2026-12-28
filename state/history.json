@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "claude",
+      "title": "Anthropic Caught Pulling a Sneaky Move in Claude Desktop!",
+      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
+      "title_variants": [
+        "Claude Desktop's Secret Data Collection Drama!",
+        "Why Anthropic Had to Yank This Claude Feature Fast!"
+      ],
+      "active_title": "Claude Desktop's Secret Data Collection Drama!",
+      "title_variant": 1,
+      "thumb_variant": 0,
+      "video_id": "IgOFB9_7nLU",
+      "published_at": "2026-12-28T16:27:58.019631+00:00"
+    },
+    {
       "topic": "copilot",
       "title": "GitHub Copilot's JetBrains Upgrade is Here!",
       "hook_style": "Open by busting a common misconception.",
@@ -2784,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "AdrBpE-7om8",
       "published_at": "2026-09-17T11:50:57.711227+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "Cursor Projects: AI Tackles Your WHOLE Application!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Cursor AI: Beyond Snippets with Projects!",
-        "Cursor's New AI: Full App Development with Projects!"
-      ],
-      "active_title": "Cursor Projects: AI Tackles Your WHOLE Application!",
-      "title_variant": 0,
-      "thumb_variant": 1,
-      "video_id": "S4VZTx0VYGc",
-      "published_at": "2026-09-16T22:21:35.680889+00:00"
     }
   ]
 }
