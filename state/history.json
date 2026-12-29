@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "cursor",
+      "title": "Cursor Cloud Agents & API Queue Are Finally Here!",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "Cursor Cloud Agents Change Everything!",
+        "Steer Cursor Cloud Agents Now!"
+      ],
+      "active_title": "Steer Cursor Cloud Agents Now!",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "xnxeemT8jus",
+      "published_at": "2026-12-29T22:47:16.220036+00:00"
+    },
+    {
+      "topic": "cursor",
       "title": "Cursor Cloud Agents Just Dropped! Major AI Coding Update",
       "hook_style": "Open with a surprising one-line stat or claim.",
       "title_variants": [
@@ -2784,20 +2798,6 @@
       "thumb_variant": 1,
       "video_id": "xVbe2zxsSRI",
       "published_at": "2026-09-18T21:44:25.175495+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot: YOU Control the AI Brain!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "GitHub Copilot Just Got Custom AI Tiers!",
-        "Master Your Copilot: New AI Model Settings!"
-      ],
-      "active_title": "Master Your Copilot: New AI Model Settings!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "cfrvVz7OgjA",
-      "published_at": "2026-09-18T09:58:48.574704+00:00"
     }
   ]
 }
