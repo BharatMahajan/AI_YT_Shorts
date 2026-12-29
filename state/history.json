@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "cursor",
+      "title": "Cursor Cloud Agents Just Dropped! Major AI Coding Update",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Cursor Cloud Agents Change AI Coding Forever!",
+        "Massive Cursor Update: Steer AI Runs Live!"
+      ],
+      "active_title": "Massive Cursor Update: Steer AI Runs Live!",
+      "title_variant": 2,
+      "thumb_variant": 1,
+      "video_id": "H3qWS2UAL2U",
+      "published_at": "2026-12-29T16:35:38.825739+00:00"
+    },
+    {
+      "topic": "cursor",
       "title": "Cursor AI Outage Hits 6 IDE Services!",
       "hook_style": "Open with a sharp question the viewer is already wondering.",
       "title_variants": [
@@ -2784,20 +2798,6 @@
       "thumb_variant": 1,
       "video_id": "cfrvVz7OgjA",
       "published_at": "2026-09-18T09:58:48.574704+00:00"
-    },
-    {
-      "topic": "ai_news",
-      "title": "Anthropic's NEW AI Agent Manager Solves Chaos!",
-      "hook_style": "Open by busting a common misconception.",
-      "title_variants": [
-        "Claude Code Projects: Next-Gen AI Agent Control!",
-        "Taming Rogue AI? Anthropic's Groundbreaking Solution!"
-      ],
-      "active_title": "Claude Code Projects: Next-Gen AI Agent Control!",
-      "title_variant": 1,
-      "thumb_variant": 0,
-      "video_id": "14L9r4Mmbqs",
-      "published_at": "2026-09-17T23:51:05.989254+00:00"
     }
   ]
 }
