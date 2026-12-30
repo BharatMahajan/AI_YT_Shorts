@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "ai_news",
+      "title": "Google's Gemini Code Breach Exposed!",
+      "hook_style": "Open with a surprising one-line stat or claim.",
+      "title_variants": [
+        "Google Confirms Gemini Code Theft!",
+        "Massive Gemini Security Breach Just Hit!"
+      ],
+      "active_title": "Google's Gemini Code Breach Exposed!",
+      "title_variant": 0,
+      "thumb_variant": 0,
+      "video_id": "KLsQwWDJxr8",
+      "published_at": "2026-12-30T11:52:50.784140+00:00"
+    },
+    {
       "topic": "cursor",
       "title": "Cursor Cloud Agents & API Queue Are Finally Here!",
       "hook_style": "Open with a bold contrarian take, then justify it.",
@@ -2784,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "pU-oq9ehJyo",
       "published_at": "2026-09-19T11:11:29.736043+00:00"
-    },
-    {
-      "topic": "copilot",
-      "title": "GitHub Copilot: Smarter Reviews & AI Brain Control!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "GitHub Copilot Just Got NEXT-LEVEL!",
-        "Your Code Reviews Just Got an AI Upgrade!"
-      ],
-      "active_title": "Your Code Reviews Just Got an AI Upgrade!",
-      "title_variant": 2,
-      "thumb_variant": 1,
-      "video_id": "xVbe2zxsSRI",
-      "published_at": "2026-09-18T21:44:25.175495+00:00"
     }
   ]
 }
