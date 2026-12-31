@@ -2,6 +2,20 @@
   "entries": [
     {
       "topic": "copilot",
+      "title": "GitHub Copilot JetBrains Update: Automations and Remote Sessions",
+      "hook_style": "Open with a bold contrarian take, then justify it.",
+      "title_variants": [
+        "GitHub Copilot JetBrains Upgrade Drops Now!",
+        "Massive GitHub Copilot Update for JetBrains!"
+      ],
+      "active_title": "GitHub Copilot JetBrains Upgrade Drops Now!",
+      "title_variant": 1,
+      "thumb_variant": 1,
+      "video_id": "Yb45JPpirCo",
+      "published_at": "2026-12-31T22:43:47.162500+00:00"
+    },
+    {
+      "topic": "copilot",
       "title": "GitHub Copilot for JetBrains Just Got Major Upgrades!",
       "hook_style": "Open mid-action, like you're continuing an exciting thought.",
       "title_variants": [
@@ -2784,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "RoDjKvKcRLc",
       "published_at": "2026-09-21T00:25:56.499977+00:00"
-    },
-    {
-      "topic": "cursor",
-      "title": "AI Can't Handle Long Projects? Cursor Projects Says: Think Again!",
-      "hook_style": "Open with a bold contrarian take, then justify it.",
-      "title_variants": [
-        "Cursor Projects: AI Just Cracked Long-Term Coding!",
-        "No More Short-Term AI! Cursor Projects Unlocks Long-Haul Dev!"
-      ],
-      "active_title": "Cursor Projects: AI Just Cracked Long-Term Coding!",
-      "title_variant": 1,
-      "thumb_variant": 1,
-      "video_id": "BO1Q-GRw6pU",
-      "published_at": "2026-09-20T11:29:41.450973+00:00"
     }
   ]
 }
