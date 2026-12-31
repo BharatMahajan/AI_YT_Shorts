@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "topic": "copilot",
+      "title": "GitHub Copilot JetBrains Update: Automations & Remote Sessions!",
+      "hook_style": "Open with 'Here's what just changed and why it matters'.",
+      "title_variants": [
+        "GitHub Copilot JetBrains Update Rocks!",
+        "Massive GitHub Copilot Upgrades in JetBrains!"
+      ],
+      "active_title": "GitHub Copilot JetBrains Update Rocks!",
+      "title_variant": 1,
+      "thumb_variant": 1,
+      "video_id": "vXjLV7d-0YU",
+      "published_at": "2026-12-31T01:05:59.451034+00:00"
+    },
+    {
       "topic": "ai_news",
       "title": "Google's Gemini Code Breach Exposed!",
       "hook_style": "Open with a surprising one-line stat or claim.",
@@ -2784,20 +2798,6 @@
       "thumb_variant": 0,
       "video_id": "3k2bNmBMWPQ",
       "published_at": "2026-09-19T23:16:17.385253+00:00"
-    },
-    {
-      "topic": "claude",
-      "title": "Claude Code Projects & Custom AI Agents Just Dropped! HUGE!",
-      "hook_style": "Open mid-action, like you're continuing an exciting thought.",
-      "title_variants": [
-        "Claude Code Gets Autonomous: Projects & AGENTS.md!",
-        "Anthropic's Claude: New Dev Tools for Autonomous AI!"
-      ],
-      "active_title": "Claude Code Projects & Custom AI Agents Just Dropped! HUGE!",
-      "title_variant": 0,
-      "thumb_variant": 0,
-      "video_id": "pU-oq9ehJyo",
-      "published_at": "2026-09-19T11:11:29.736043+00:00"
     }
   ]
 }
